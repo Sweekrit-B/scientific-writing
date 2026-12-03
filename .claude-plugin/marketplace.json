@@ -1,0 +1,12 @@
+{
+  "name": "scientific-writing",
+  "owner": { "name": "Sweekrit Bhatnagar" },
+  "metadata": { "description": "Scientific report and proposal writing skill for Claude." },
+  "plugins": [
+    {
+      "name": "scientific-writing",
+      "source": "./",
+      "description": "Draft, audit, and revise scientific reports, papers, and research proposals."
+    }
+  ]
+}

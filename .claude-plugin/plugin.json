@@ -1,0 +1,8 @@
+{
+  "name": "scientific-writing",
+  "version": "1.0.0",
+  "description": "Draft, audit, and revise scientific reports, papers, and research proposals without changing numbers or adding claims.",
+  "author": { "name": "Sweekrit Bhatnagar" },
+  "license": "MIT",
+  "keywords": ["scientific-writing", "latex", "research", "proposal", "editing"]
+}
